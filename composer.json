@@ -1,25 +1,44 @@
 {
     "name": "waiter24/module-export",
-    "description": "Export Magento 2 catalog to Waiter24 and embed the AI chat widget",
-    "version": "1.3.2",
+    "description": "waiter24.ai AI waiter chat for Magento 2 restaurants and food delivery: exports the menu, answers guests and adds dishes to the Magento cart",
+    "keywords": [
+        "magento2",
+        "magento2-module",
+        "hyva",
+        "restaurant",
+        "food-ordering",
+        "ai-chatbot",
+        "chat-widget",
+        "waiter24"
+    ],
+    "version": "1.3.3",
     "type": "magento2-module",
-    "keywords": ["magento2", "magento2-module", "restaurant", "food-delivery", "ai", "chatbot", "chat-widget"],
     "license": "proprietary",
     "homepage": "https://waiter24.ai",
-    "support": {
-        "email": "support@waiter24.ai",
-        "source": "https://github.com/waiter24ai/waiter24-magento2",
-        "docs": "https://github.com/waiter24ai/waiter24-magento2#readme"
-    },
     "authors": [
         {
-            "name": "waiter24",
+            "name": "waiter24.ai",
+            "email": "support@waiter24.ai",
             "homepage": "https://waiter24.ai"
         }
     ],
+    "support": {
+        "email": "support@waiter24.ai",
+        "docs": "https://waiter24.ai/en/docs",
+        "issues": "https://github.com/waiter24ai/waiter24-magento2/issues",
+        "source": "https://github.com/waiter24ai/waiter24-magento2"
+    },
     "require": {
         "php": ">=8.1",
-        "magento/framework": "^103.0"
+        "magento/framework": "^103.0",
+        "magento/module-backend": "^102.0",
+        "magento/module-catalog": "^104.0",
+        "magento/module-catalog-inventory": "^100.4",
+        "magento/module-checkout": "^100.4",
+        "magento/module-config": "^101.2",
+        "magento/module-configurable-product": "^100.4",
+        "magento/module-quote": "^101.2",
+        "magento/module-store": "^101.1"
     },
     "autoload": {
         "files": [

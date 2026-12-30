@@ -24,11 +24,10 @@
 
 ### Composer
 
-The module is not on Packagist, so add this repository first. From the Magento root:
+From the Magento root:
 
 ```bash
-composer config repositories.waiter24 vcs https://github.com/waiter24ai/waiter24-magento2.git
-composer require waiter24/module-export:dev-main
+composer require waiter24/module-export
 bin/magento module:enable Waiter24_Export
 bin/magento setup:upgrade
 bin/magento cache:flush
